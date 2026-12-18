@@ -1,0 +1,1 @@
+mdci ALL=(ALL) NOPASSWD: /usr/local/share/myx.common/bin/lib/installAuthorizedKey, /usr/local/share/myx.common/bin/lib/installUser, /usr/local/share/myx.common/bin/lib/installUserGroupMembership, /usr/sbin/pw, /bin/chmod, /bin/chown, /bin/mkdir, /bin/ps, /bin/kill

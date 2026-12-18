@@ -1,0 +1,2 @@
+echo "📘 syntax: ControlUserTools.fn.sh <account-project> <project-selector> [--execute [<ExecuteParallel option>...]]" >&2
+echo "📘 syntax: ControlUserTools.fn.sh [--help]" >&2

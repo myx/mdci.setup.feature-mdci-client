@@ -1,0 +1,15 @@
+Name: setup.feature-mdci-client
+Requires: \
+	standard/setup.machine-freebsd \
+
+Provides: \
+	standard/setup.feature-mdci-client \
+	\
+	image-prepare:sync-source-files:**:data/sudoers.d:sudoers.d \
+
+Declares: \
+	custom-commands-path:sh-scripts \
+
+Keywords: \
+	mdci-client \
+	deploy \
