@@ -5,6 +5,7 @@ Requires: \
 Provides: \
 	standard/setup.feature-mdci-client \
 	\
+	image-install:exec-update-before:host/install/common-mdci-client-membership.txt \
 	image-prepare:sync-source-files:**:data/sudoers.d:sudoers.d \
 
 Declares: \

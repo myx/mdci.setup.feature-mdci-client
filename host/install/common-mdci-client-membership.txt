@@ -1,0 +1,10 @@
+#!/bin/sh
+## Add the admin users (USER_LIST) to the deploy account group so they may run the same sudoers and service commands.
+
+set -e
+
+[ -n "${MDCI_USER:-}" ] || { echo "⛔ ERROR: mdci-client: MDCI_USER is not set" >&2 ; exit 1 ; }
+
+for mdciUserName in ${USER_LIST:-} ; do
+	myx.common lib/installUserGroupMembership "$mdciUserName" "$MDCI_USER" || { echo "⛔ ERROR: mdci-client: adding $mdciUserName to group $MDCI_USER failed" >&2 ; exit 1 ; }
+done
