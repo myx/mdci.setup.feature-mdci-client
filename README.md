@@ -4,10 +4,8 @@ The MDCI deploy client's shared half: the narrow sudoers fragment, the admin
 group membership fragment, and the rig commands that manage a machine's deploy
 account.
 
-Two of the three deploy clients require it: `client.deploy-mdv` and
-`cloud.dev/deploy.client-dev`. `client.deploy-mel` does not require it yet. It
-supplies its parts once, so the deploy clients stay thin and the same deploy
-access applies in every namespace.
+Each namespace's deploy client requires it. It supplies its parts once, so the
+deploy clients stay thin and the same deploy access applies in every namespace.
 
 ## Requires
 
